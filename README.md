@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Karan Yadav 👋
 
-<!--
-**yadavkaran4988-lgtm/yadavkaran4988-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+🎓 BCA Student
 
-Here are some ideas to get you started:
+🤖 Machine Learning Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Data Analysis & Visualization
+
+🗄️ SQL and Database Management
+
+💡 Building AI and Data Science Projects
+
+## Skills
+- Python
+- SQL
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+- Data Analysis
+- Machine Learning
+
+## Projects
+
+### 🚢 Titanic Survival Prediction
+Machine Learning model to predict Titanic passenger survival.
+
+### 🌍 Global Health & Economy Analysis
+Data analysis and visualization of global health and economic indicators.
+
+## Current Focus
+- Machine Learning
+- Data Analytics
+- Real-world AI Projects
