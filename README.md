@@ -26,7 +26,7 @@
 ## 🚀 Featured Projects
 
 ### 🛒 Customer Shopping Behavior Analysis
-End-to-end customer shopping behavior analysis using **Python, PostgreSQL, SQL, and Power BI**. Analyzed 3,900 purchases to uncover customer patterns, revenue trends, product performance, discount behavior, subscription trends, and actionable business insights.
+End-to-end customer shopping behavior analysis using **Python, SQL, and Power BI**. Analyzed 3,900 purchases to uncover customer patterns, revenue trends, product performance, discount behavior, subscription trends, and actionable business insights.
 
 ### 🛍️ E-Commerce Analytics Dashboard
 Interactive **E-Commerce Analytics Dashboard** focused on analyzing sales performance, customer behavior, product trends, and key business metrics through data visualization.
