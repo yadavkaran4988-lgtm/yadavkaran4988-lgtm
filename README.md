@@ -22,13 +22,20 @@
 - Data Analysis
 - Machine Learning
 
-## Projects
+- 
+## 🚀 Featured Projects
 
-### 🚢 Titanic Survival Prediction
-Machine Learning model to predict Titanic passenger survival.
+### 🛒 Customer Shopping Behavior Analysis
+End-to-end customer shopping behavior analysis using **Python, PostgreSQL, SQL, and Power BI**. Analyzed 3,900 purchases to uncover customer patterns, revenue trends, product performance, discount behavior, subscription trends, and actionable business insights.
 
-### 🌍 Global Health & Economy Analysis
-Data analysis and visualization of global health and economic indicators.
+### 🛍️ E-Commerce Analytics Dashboard
+Interactive **E-Commerce Analytics Dashboard** focused on analyzing sales performance, customer behavior, product trends, and key business metrics through data visualization.
+
+### 🏏 IPL Analytics Dashboard
+Interactive **IPL Analytics Dashboard** for analyzing match data, team performance, player statistics, winning trends, toss decisions, venues, and other key IPL insights.
+
+### 🦠 COVID-19 Analytics Dashboard
+Interactive **COVID-19 Analytics Dashboard** for exploring COVID-19 trends, cases, recoveries, deaths, and other important statistics through data analysis and visualization.
 
 ## Current Focus
 - Machine Learning
